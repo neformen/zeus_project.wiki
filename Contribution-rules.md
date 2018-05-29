@@ -7,13 +7,16 @@ Avoid push changes directly into branches. Use **pull request** for pushing any 
 # Branch naming convention
 
 * Feature branches
-`feature/feature-name`
+
+    `feature/feature-name`
 
 * Bug branches
-`bug/bug-name`
+
+    `bug/bug-name`
 
 * Release branches
-`release-*`
+
+    `release-*`
 
 # Git message convention
 For better understanding your work, please use next message convention.
@@ -21,5 +24,7 @@ For better understanding your work, please use next message convention.
 *part_of_code*: *several_words_about_work*
 
 **Example**
+
 FE: add header component
+
 BE: create users API
